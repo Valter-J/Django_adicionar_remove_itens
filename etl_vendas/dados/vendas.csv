@@ -1,0 +1,11 @@
+pedido;data;produto;categoria;quantidade;preco_unitario;cidade
+1001;05/01/2026;  caderno ;papelaria;3;12,50;brasília
+1002;05/01/2026;Caneta azul;Papelaria;10;2,90;Goiânia
+1003;06/01/2026;MOUSE USB;informática;1;49,90;brasília
+1003;06/01/2026;MOUSE USB;informática;1;49,90;brasília
+1004;07/01/2026;Teclado;Informática;2;;São Paulo
+1005;31/02/2026;Mochila;Acessórios;1;129,00;Recife
+1006;08/01/2026;Pendrive 32GB;Informática;-2;35,00;Brasília
+1007;09/01/2026;Marca-texto;papelaria;4;5,75;goiânia
+1008;10/01/2026;fone de ouvido;Informática;1;89,90;São Paulo
+1009;10/01/2026;Garrafa;acessórios;2;39,90;Recife
